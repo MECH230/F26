@@ -42,6 +42,8 @@ nav:
     url: /staff/
 
 aux_links:
+  My Grades:
+    - 'https://mech230.github.io/notes/grades.html'
   Theresa Honein:
     - 'https://thh00.github.io'
 footer_content:
