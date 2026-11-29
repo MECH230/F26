@@ -24,7 +24,7 @@ contents:
         title: Set 07 - Serret Frenet Basis
         description: The Serret-Frenet Triad (Kinematics and kinetics)
         link: "/F26/assets/problem_sets/set07_serret_frenet.pdf"
-        solution_link: "https://drive.google.com/file/d/1b1xLddZE57QutVsDV-vdh0Cq54TzTCdR/view?usp=sharing" 
+        solution_link: "/F26/assets/problem_sets/set07_serret_frenet_solutions.pdf"
 
 ---
 

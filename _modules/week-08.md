@@ -10,7 +10,7 @@ contents:
         title: Set 14 - System of particles
         description: System of particles
         link: "/F26/assets/problem_sets/set14_systems_of_particles.pdf"
-        # solution_link: "https://drive.google.com/file/d/1-EJ7wOP-45XG42l5Hm-FqEPQov0KXUGO/view?usp=sharing"
+        solution_link: "/F26/assets/problem_sets/set14_systems_of_particles_solutions.pdf"
 
   - date: 2026-10-20
     items:

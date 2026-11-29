@@ -12,7 +12,7 @@ contents:
         title: Set 04 - BoLM
         description: Vector Calculus
         link: "/F26/assets/problem_sets/set04_BoLM.pdf"
-        solution_link: "https://drive.google.com/file/d/1h9Qvm8xrChDn0nc_mA3YmJFQQkqip3bK/view?usp=sharing"
+        solution_link: "/F26/assets/problem_sets/set04_BoLM_solutions.pdf"
 
   - date: 2026-09-08
     items:
@@ -30,5 +30,5 @@ contents:
         title: Set 05 - Cylindrical Polar Coordinates
         description: Cylindrical Polar Coordinates
         link: "/F26/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf"
-        solution_link: "https://drive.google.com/file/d/1yIsWTcWmkESezAB9Y0kOehnloWfJB0xo/view?usp=sharing"
+        solution_link: "/F26/assets/problem_sets/set05_cylinderical_polar_coordinates_solutions.pdf"
 ---

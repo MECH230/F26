@@ -13,7 +13,7 @@ contents:
         title: Set 11 - Power, Work and Energy
         description: Power, Work and Energy
         link: "/F26/assets/problem_sets/set11_energy.pdf"
-        solution_link: "https://drive.google.com/file/d/1V517nd8I-nWCTby-oDDYmkANO6AASa3T/view?usp=sharing"
+        solution_link: "/F26/assets/problem_sets/set11_energy_solutions.pdf"
 
   - date: 2025-10-06
     items:
@@ -31,7 +31,7 @@ contents:
         title: Set 12 - Momenta and Impulses for a Particle
         description: Momenta and Impulses for a Particle
         link: "/F26/assets/problem_sets/set12_impulse_and_momentum.pdf"
-        solution_link: "https://drive.google.com/file/d/1wcNY8hNATygu3Rvxtz3GHylEGTLoX-ep/view?usp=sharing"
+        solution_link: "/F26/assets/problem_sets/set12_impulse_and_momentum_solutions.pdf"
 
       
 ---
