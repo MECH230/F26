@@ -21,7 +21,7 @@ contents:
       - type: problem_set
         title: Set 17 - Rolling and Sliding
         description: Rolling and Sliding
-        link: "https://drive.google.com/file/d/1TG-p-p5oe03MGBDSplyQve9iaqZs85_e/view?usp=drivesdk"
+        link: "/F26/assets/problem_sets/set17_rolling_and_sliding.pdf"
         # solution_link: "https://drive.google.com/file/d/1zH4NS4p3W1i6yhKuxcGCI86kkndlHy1w/view?usp=sharing"
 
 ---

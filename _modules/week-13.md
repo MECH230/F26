@@ -15,7 +15,7 @@ contents:
       - type: problem_set
         title: Set 22 - Impulse Momentum for RB
         description: Impulse Momentum for RB
-        link: "https://drive.google.com/file/d/1hEpgojVoo9hp0toHVOX6lFYy93x9XHwp/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set22_RB_impulse_momentum.pdf"
         # solution_link: "https://drive.google.com/file/d/1SGmQW9iF0-pGzyHYuKJPpLl79j1BOFkd/view?usp=sharing"
       - type: problem_set
         title: Set 22extra - Impulse Momentum for RB
@@ -36,7 +36,7 @@ contents:
       - type: problem_set
         title: Set 23 - Work-Energy Theorem for RB
         description: Work-Energy Theorem for RB
-        link: "https://drive.google.com/file/d/1FocIAMMziaKOkA_uap6GP5oNJtHhlNgu/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set23_RB_work_energy_theorem.pdf"
         # solution_link: "https://drive.google.com/file/d/1aD_aNOiEBI1TwSGhryG7t1RPm5ReFro_/view?usp=sharing"
 
 ---

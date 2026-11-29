@@ -15,7 +15,7 @@ contents:
       - type: problem_set
         title: Set 08 - Relative motion & Corotational Bases
         description: Relative motion between translating rigid bodies
-        link: "https://drive.google.com/file/d/1hwEG-R41jOvvTRq6h_WUQV8jpUsSx_MM/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set08_relative_motion_corotational_basis.pdf"
         solution_link: "https://drive.google.com/file/d/1QQgxl9akanrvbiTawejY5GBnRvIU_roY/view?usp=sharing"
       - type: problem_set
         title: Extra problems
@@ -31,11 +31,11 @@ contents:
       - type: problem_set
         title: Set 06 - Constrained Motion
         description: Constrained Motion
-        link: "https://drive.google.com/file/d/1-QKKKfUyWn7hXj6hJiVO0Dr5HmtkHfCq/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set06_contrained_motion.pdf"
         solution_link: "https://drive.google.com/file/d/17TN8jIvKAnF6jTBRieOHPj_Z5CzSGIDW/view?usp=sharing"
       - type: problem_set
         title: Set 09 - Linear Springs
-        link: "https://drive.google.com/file/d/1PPmsn8k0RBkiC5EZDqbrWm2oazFJ58K-/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set09_spring_force.pdf"
         solution_link: "https://drive.google.com/file/d/1idOOkHZUpZvmYzPySBzcsQRegyvanBLt/view?usp=sharing"
 
 ---      

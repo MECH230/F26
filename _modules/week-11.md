@@ -10,7 +10,7 @@ contents:
       - type: problem_set
         title: Set 18 - Moments of Inertia
         description: Moments of Inertia
-        link: "https://drive.google.com/file/d/1FrStbQBfU1WJdupAxwplOqCcVOlT1MDA/view?usp=drivesdk"
+        link: "/F26/assets/problem_sets/set18_angular_momentum_of_RB.pdf"
         # solution_link: "https://drive.google.com/file/d/1TMBfiHpO4zVmhWJ6B0YyNqFl7QGAbNTL/view?usp=sharing"
       - type: reading
         title: Moments of inertia of common shapes
@@ -31,7 +31,7 @@ contents:
       - type: problem_set
         title: Set 19 - RB Translation
         description: RB Translation
-        link: "https://drive.google.com/file/d/1F-MeHorwTKtKI9ve2Uu4VWNxyBTFdleE/view?usp=drivesdk"
+        link: "/F26/assets/problem_sets/set19_RB_translation.pdf"
         # solution_link: "https://drive.google.com/file/d/1cWLXh_22_5AvUQozUIWtCH-nQiw-i3ab/view?usp=sharing"
 
 ---

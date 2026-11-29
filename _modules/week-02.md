@@ -11,7 +11,7 @@ contents:
       - type: problem_set
         title: Set 04 - BoLM
         description: Vector Calculus
-        link: "https://drive.google.com/file/d/1hzLar_sEoBvpHJAOsyIHDikUVa69_Wj5/view?usp=share_link"
+        link: "/F26/assets/problem_sets/set04_BoLM.pdf"
         solution_link: "https://drive.google.com/file/d/1h9Qvm8xrChDn0nc_mA3YmJFQQkqip3bK/view?usp=sharing"
 
   - date: 2026-09-08
@@ -29,6 +29,6 @@ contents:
       - type: problem_set
         title: Set 05 - Cylindrical Polar Coordinates
         description: Cylindrical Polar Coordinates
-        link: "https://drive.google.com/file/d/1alGJjNQTW5Y4YuJbuRWnATfEbNjHcOqo/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf"
         solution_link: "https://drive.google.com/file/d/1yIsWTcWmkESezAB9Y0kOehnloWfJB0xo/view?usp=sharing"
 ---

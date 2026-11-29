@@ -9,7 +9,7 @@ contents:
       - type: problem_set
         title: Set 20 - Fixed Point Rotation
         description: Fixed Point Rotation
-        link: "https://drive.google.com/file/d/10OQTCzNy8afWTOxPlnSZsEC2p7ICHGr1/view?usp=drivesdk"
+        link: "/F26/assets/problem_sets/set20_fixed_point_rotation.pdf"
         # solution_link: "https://drive.google.com/file/d/1z6pggrTpit09bFFZIWts5xhDqnpYyOmZ/view?usp=sharing"
 
   - date: 2025-11-17
@@ -26,7 +26,7 @@ contents:
       - type: problem_set
         title: Set 21 - General Plane Motion
         description: General Plane Motion
-        link: "https://drive.google.com/file/d/1DYb5kZDtFHb2zkt1j6oQb8WzjKeX70BS/view?usp=sharing"
+        link: "/F26/assets/problem_sets/set21_general_plane_motion.pdf"
         # solution_link: "https://drive.google.com/file/d/1LoCTv4pIeHd6_30ZSJ7iADUXRYJuruK-/view?usp=sharing"
       
 ---

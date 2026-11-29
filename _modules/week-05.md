@@ -8,7 +8,7 @@ contents:
           - Friction
       - type: problem_set
         title: Set 10 - Friction
-        link: "https://drive.google.com/file/d/1nKPBxZllszzjLq9zS4fBAja8wvQ8A845/view?usp=share_link"
+        link: "/F26/assets/problem_sets/set10_friction_force.pdf"
         solution_link: "https://drive.google.com/file/d/1G7XGZXx6UJhoQ5DoprRjWqgPtN6qkkpd/view?usp=sharing"
 
   - date: 2026-09-29
