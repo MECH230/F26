@@ -10,7 +10,6 @@ contents:
         title: Set 20 - Fixed Point Rotation
         description: Fixed Point Rotation
         link: "/F26/assets/problem_sets/set20_fixed_point_rotation.pdf"
-        solution_link: "/F26/assets/problem_sets/set20_fixed_point_rotation_solutions.pdf"
 
   - date: 2025-11-17
     items:
@@ -27,6 +26,5 @@ contents:
         title: Set 21 - General Plane Motion
         description: General Plane Motion
         link: "/F26/assets/problem_sets/set21_general_plane_motion.pdf"
-        solution_link: "/F26/assets/problem_sets/set21_general_plane_motion_solutions.pdf"
       
 ---

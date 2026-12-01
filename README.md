@@ -39,13 +39,13 @@ All the homework is posted on and submitted through [Gradescope](https://www.gra
 | Set 15 | [Rigid Body Kinematics](assets/problem_sets/set15_rigid_body_kinematics.pdf) | [Solution](assets/problem_sets/set15_rigid_body_kinematics_solutions.pdf) |
 | Set 16 | [IC and Particle in Noninertial Frame](assets/problem_sets/set16_IC_and_noninertial_frame.pdf) | [Solution](assets/problem_sets/set16_IC_and_noninertial_frame_solutions.pdf) |
 | Set 17 | [Rolling and Sliding](assets/problem_sets/set17_rolling_and_sliding.pdf) | [Solution](assets/problem_sets/set17_rolling_and_sliding_solutions.pdf) |
-| Set 18 | [Angular Momentum of a Rigid Body](assets/problem_sets/set18_angular_momentum_of_RB.pdf) | [Solution](assets/problem_sets/set18_angular_momentum_of_RB_solutions.pdf) |
-| Set 19 | [Rigid Body Translation](assets/problem_sets/set19_RB_translation.pdf) | [Solution](assets/problem_sets/set19_RB_translation_solutions.pdf) |
-| Set 20 | [Fixed Point Rotation](assets/problem_sets/set20_fixed_point_rotation.pdf) | [Solution](assets/problem_sets/set20_fixed_point_rotation_solutions.pdf) |
-| Set 21 | [General Plane Motion](assets/problem_sets/set21_general_plane_motion.pdf) | [Solution](assets/problem_sets/set21_general_plane_motion_solutions.pdf) |
-| Set 22 | [Impulse and Momentum for Rigid Bodies](assets/problem_sets/set22_RB_impulse_momentum.pdf) | [Solution](assets/problem_sets/set22_RB_impulse_momentum_solutions.pdf) |
-| Set 23 | [Work-Energy Theorem for Rigid Bodies](assets/problem_sets/set23_RB_work_energy_theorem.pdf) | [Solution](assets/problem_sets/set23_RB_work_energy_theorem_solutions.pdf) |
-| Set 24 | [Lagrangian Mechanics](assets/problem_sets/set24_lagrangian_mechanics.pdf) | [Solution](assets/problem_sets/set24_lagrangian_mechanics_solutions.pdf) |
+| Set 18 | [Angular Momentum of a Rigid Body](assets/problem_sets/set18_angular_momentum_of_RB.pdf) | |
+| Set 19 | [Rigid Body Translation](assets/problem_sets/set19_RB_translation.pdf) | |
+| Set 20 | [Fixed Point Rotation](assets/problem_sets/set20_fixed_point_rotation.pdf) | |
+| Set 21 | [General Plane Motion](assets/problem_sets/set21_general_plane_motion.pdf) | |
+| Set 22 | [Impulse and Momentum for Rigid Bodies](assets/problem_sets/set22_RB_impulse_momentum.pdf) | |
+| Set 23 | [Work-Energy Theorem for Rigid Bodies](assets/problem_sets/set23_RB_work_energy_theorem.pdf) | |
+| Set 24 | [Lagrangian Mechanics](assets/problem_sets/set24_lagrangian_mechanics.pdf) | |
 
 # Exam Schedule
 
