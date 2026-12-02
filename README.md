@@ -53,7 +53,7 @@ All the homework is posted on and submitted through [Gradescope](https://www.gra
 | -- | -- | -- |
 | Exam 1 | Tuesday September 22, 9:30-10:15 AM | IOEC224A |
 | Exam 2 | Tuesday November 3, 3:30-5:30 PM | ELH |
-| Final Exam | TBD between Dec 9-18 | TBD |
+| Final Exam | Friday December 11, 1:00 PM | IOEC210A |
 
 # Previous Exams
 
