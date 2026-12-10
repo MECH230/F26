@@ -10,6 +10,7 @@ contents:
         title: Set 24 - Lagrangian Mechanics
         description: Lagrangian Mechanics
         link: "/F26/assets/problem_sets/set24_lagrangian_mechanics.pdf"
+        solution_link: "/F26/assets/problem_sets/set24_lagrangian_mechanics_solutions.pdf"
 
   - date: 2026-12-01
     items:
